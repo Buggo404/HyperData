@@ -8,12 +8,14 @@
 	"supports": [
 		"OS1.0",
 		"OS2.0",
-		"OS3.0"
+		"OS3.0",
+		"OS4.0"
 	],
 	"android": [
 		"14.0",
 		"15.0",
-		"16.0"
+		"16.0",
+		"17.0"
 	],
 	"type": "phone",
 	"miui": "no",
@@ -200,6 +202,15 @@
 			"zone": "1",
 			"ep": "0",
 			"roms": {
+				"OS4.0.2.0.XNNCNXM": {
+					"os": "OS4.0.2.0.XNNCNXM",
+					"android": "17.0",
+					"release": "2026-12-07",
+					"aspatch": "2026-11-01",
+					"recovery": "rothko-ota_full-OS4.0.2.0.XNNCNXM-user-17.0-725a316518.zip",
+					"fastboot": "",
+					"ctelecom": ""
+				},
 				"OS3.0.308.0.WNNCNXM": {
 					"os": "OS3.0.308.0.WNNCNXM",
 					"android": "16.0",
@@ -2277,6 +2288,14 @@
 			"zone": "2",
 			"ep": "0",
 			"roms": {
+				"OS3.0.5.0.WNNJPXM": {
+					"os": "OS3.0.5.0.WNNJPXM",
+					"android": "16.0",
+					"release": "2026-12-04",
+					"aspatch": "2026-11-01",
+					"recovery": "rothko_jp_global-ota_full-OS3.0.5.0.WNNJPXM-user-16.0-fdd1a2e422.zip",
+					"fastboot": ""
+				},
 				"OS3.0.4.0.WNNJPXM": {
 					"os": "OS3.0.4.0.WNNJPXM",
 					"android": "16.0",

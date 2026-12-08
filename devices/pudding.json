@@ -239,6 +239,15 @@
 			"zone": "1",
 			"ep": "0",
 			"roms": {
+				"OS4.0.8.0.XPCCNXM": {
+					"os": "OS4.0.8.0.XPCCNXM",
+					"android": "17.0",
+					"release": "2026-12-08",
+					"aspatch": "2026-11-01",
+					"recovery": "pudding-ota_full-OS4.0.8.0.XPCCNXM-user-17.0-bcf7cb3405.zip",
+					"fastboot": "",
+					"ctelecom": ""
+				},
 				"OS4.0.6.0.XPCCNXM": {
 					"os": "OS4.0.6.0.XPCCNXM",
 					"android": "17.0",
@@ -1348,6 +1357,14 @@
 			"zone": "2",
 			"ep": "0",
 			"roms": {
+				"OS3.0.304.0.WPCIDXM": {
+					"os": "OS3.0.304.0.WPCIDXM",
+					"android": "16.0",
+					"release": "2026-12-04",
+					"aspatch": "2026-10-01",
+					"recovery": "pudding_id_global-ota_full-OS3.0.304.0.WPCIDXM-user-16.0-68c3f3dd95.zip",
+					"fastboot": ""
+				},
 				"OS3.0.303.0.WPCIDXM": {
 					"os": "OS3.0.303.0.WPCIDXM",
 					"android": "16.0",
